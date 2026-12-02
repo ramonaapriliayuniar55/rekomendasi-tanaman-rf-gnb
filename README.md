@@ -1,4 +1,3 @@
-# rekomendasi-tanaman-rf-gnb
 # Perbandingan Random Forest dan Gaussian Naive Bayes untuk Klasifikasi Rekomendasi Tanaman
 
 ## Cara menjalankan
